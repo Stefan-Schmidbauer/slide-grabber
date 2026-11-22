@@ -8,6 +8,11 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Only propose releases that are at least a week old: hijacked packages
+    # are usually caught and pulled within days, so the delay keeps them out.
+    # Security updates ignore the cooldown and still arrive immediately.
+    cooldown:
+      default-days: 7
     groups:
       github-actions:
         patterns: ["*"]
