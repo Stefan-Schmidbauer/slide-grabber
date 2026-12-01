@@ -48,7 +48,7 @@ Privacy first: SlideGrabber collects no data, uses no analytics, and never sends
 
 Free and open source (MIT licence) — a private project. The full source is on GitHub, so you can read exactly what it does before you install it.
 
-Questions or feedback? Email support@ancroo.com.
+Questions or feedback? Email contact@ancroo.com.
 
 Try it out on the demo deck:
 https://stefan-schmidbauer.github.io/slide-grabber/demo/
@@ -70,7 +70,7 @@ in both.
 |---|---|
 | Homepage URL | `https://github.com/Stefan-Schmidbauer/slide-grabber` |
 | Support URL | `https://github.com/Stefan-Schmidbauer/slide-grabber/issues` |
-| Contact email (Account tab) | `support@ancroo.com` — the public address for users, never the login of the publisher account |
+| Contact email (Account tab) | `contact@ancroo.com` — the public address for users, never the login of the publisher account |
 
 **Privacy policy URL:**
 
@@ -265,7 +265,7 @@ The About dialog in the side panel links out to several URLs, all of them live:
 
 - **Source / Privacy** → `github.com/Stefan-Schmidbauer/slide-grabber` (the repo
   is public; Privacy points at `PRIVACY.md` in it).
-- **Send Feedback** → `mailto:support@ancroo.com`.
+- **Send Feedback** → `mailto:contact@ancroo.com`.
 - **Demo** → GitHub Pages URL above.
 - **Rate on Chrome Web Store** → the listing URL above with `/reviews` appended,
   so the link lands directly on the review form.

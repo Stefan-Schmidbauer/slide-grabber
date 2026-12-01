@@ -132,7 +132,7 @@ instead of opening a public issue.
 
 ## Feedback
 
-Questions or feedback? Email [support@ancroo.com](mailto:support@ancroo.com) or
+Questions or feedback? Email [contact@ancroo.com](mailto:contact@ancroo.com) or
 open an [issue](https://github.com/Stefan-Schmidbauer/slide-grabber/issues).
 
 ## License
