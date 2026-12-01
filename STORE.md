@@ -46,9 +46,9 @@ Features:
 
 Privacy first: SlideGrabber collects no data, uses no analytics, and never sends anything to any server. Every image is written straight to your local Downloads folder.
 
-Free and open source (MIT licence) — the full source is on GitHub, so you can read exactly what it does before you install it.
+Free and open source (MIT licence) — a private project. The full source is on GitHub, so you can read exactly what it does before you install it.
 
-Questions or feedback? Email support@ancroo.com — happy to help.
+Questions or feedback? Email support@ancroo.com.
 
 Try it out on the demo deck:
 https://stefan-schmidbauer.github.io/slide-grabber/demo/
